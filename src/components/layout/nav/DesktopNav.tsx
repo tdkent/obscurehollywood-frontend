@@ -5,12 +5,15 @@ import { navLinks } from "@/lib/navLinks";
 export default function DesktopNav() {
 	const { pathname } = useLocation();
 	const isHome = pathname === "/";
+
+	const removeHomeLink = navLinks.filter((link) => link.href !== "/");
+
 	return (
 		<nav className="max-lg:hidden">
 			<ul
 				className={`flex items-center gap-8 lg:gap-10 xl:gap-12 ${isHome ? "text-light-text" : ""}`}
 			>
-				{navLinks.map((link) => {
+				{removeHomeLink.map((link) => {
 					return (
 						<li key={link.label}>
 							<Link

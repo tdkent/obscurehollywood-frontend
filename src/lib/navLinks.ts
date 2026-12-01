@@ -26,4 +26,9 @@ export const navLinks: NavLink[] = [
 		label: "Quiz",
 		testId: "quiz-link",
 	},
+	{
+		href: "/dedication",
+		label: "Dedication",
+		testId: "dedication-link",
+	},
 ];
