@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import Image from "@/components/image/Image";
 import { DOMAIN_URL } from "@/constants/api.constants";
 
 const description =
@@ -41,6 +42,14 @@ function RouteComponent() {
 					<header className="flex flex-col gap-2">
 						<h1 className="text-3xl md:text-4xl">Dedication</h1>
 					</header>
+					<Image
+						altText="Elaine M. Kent, 1943-2006"
+						slug="elaine-kent"
+						fetchPriority="high"
+						lazyLoading="eager"
+						containerStyles="border lg:w-3/4 xl:w-200"
+						sizes="(max-width: 1024px) 100vw, (max-width: 1170px) 75vw, 800px"
+					/>
 					<section className="flex flex-col gap-4">
 						<h2 className="text-xl">Elaine Kent, 1943-2026</h2>
 						<p className="font-light lg:text-[17px] lg:w-3/4">
