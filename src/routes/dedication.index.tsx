@@ -44,9 +44,13 @@ function RouteComponent() {
 					<section className="flex flex-col gap-4">
 						<h2 className="text-xl">Elaine Kent, 1943-2026</h2>
 						<p className="font-light lg:text-[17px] lg:w-3/4">
-							Dedicated in memory of Elaine Kent, founder and primary author of
-							Obscure Hollywood. We hope to continue providing new articles,
-							updates, and improvements in her absence for many years to come.
+							This website is lovingly dedicated to the memory of its founder
+							and chief contributor, Elaine M. Kent.
+						</p>
+						<p>"She was a Force of Nature."</p>
+						<p className="font-light lg:text-[17px] lg:w-3/4">
+							We hope to continue providing new articles and updates in her
+							absence for many years to come.
 						</p>
 					</section>
 				</div>
